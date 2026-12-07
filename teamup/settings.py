@@ -16,7 +16,7 @@ SECRET_KEY = os.environ.get(
 # DJANGO_DEBUG=False python manage.py runserver --insecure
 DEBUG = os.environ.get("DJANGO_DEBUG", "True").lower() in ("true", "1", "yes")
 
-ALLOWED_HOSTS = ["127.0.0.1", "localhost", "testserver"]
+ALLOWED_HOSTS = ["127.0.0.1", "localhost", "testserver", "teamup-9b7h.onrender.com"]
 
 # Support Render external hostname (e.g. teamup-xxxx.onrender.com)
 RENDER_EXTERNAL_HOSTNAME = os.environ.get("RENDER_EXTERNAL_HOSTNAME")

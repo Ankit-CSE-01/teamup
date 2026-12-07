@@ -1,6 +1,9 @@
 # TeamUp — University Project & Hackathon Teammate Matchmaking Platform
 
-**Course:** INT253 — Web Development in Python using Django
+**Course:** INT253 — Web Development in Python using Django  
+**Author:** Ankit Raj (`12321897`) · **Timeline:** Sep – Nov 2026 (Autumn 2026)  
+**Live Deployed App (Render):** [https://teamup-9b7h.onrender.com](https://teamup-9b7h.onrender.com)  
+**SRS Documentation:** [TeamUp_SRS_CA3.pdf](TeamUp_SRS_CA3.pdf) | [TeamUp_SRS_CA3.docx](TeamUp_SRS_CA3.docx) | **Demo Video:** [TeamUp_Demo_Video.mp4](TeamUp_Demo_Video.mp4)
 
 TeamUp solves a real discovery problem in Computer Science & Engineering (CSE) departments: students looking for teammates for Smart India Hackathon, course mini-projects, final-year capstones, research papers, and campus startups no longer have to rely on scattered WhatsApp forwards. Students build a skill-tagged profile, discover projects ranked by percentage skill overlap, search a peer directory, invite teammates, and manage join requests in one place—while Faculty coordinators get analytics dashboards and CSV roster exports.
 
